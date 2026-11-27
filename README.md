@@ -86,3 +86,4 @@ python tools/verify_pages_ota.py --url https://moon-velpro.github.io/InkMist/fir
 16 MiB 合并 Flash 镜像不得作为 OTA folio.bin。原有更新界面、下载恢复、校验、备用应用分区安装及重启机制均不改动。
 
 任何网络检查不符合现有客户端要求时，停止正式发布；不得改为重定向地址或放宽客户端校验。GitHub Releases 和 raw.githubusercontent.com 不是本任务的 OTA 下载替代地址。
+Pages publishing source: main / (root).
